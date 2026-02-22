@@ -1,0 +1,14 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "699ad442d78dffdb6dea55c6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "699ad42de12ce16820313fbd",
+  "schema": {
+    "response": "string - The agent's recommendation response in markdown format",
+    "products": "array of objects with {name, description, features[], fit_reason}",
+    "is_comparison": "boolean - Whether this response contains a product comparison"
+  }
+}
